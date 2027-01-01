@@ -90,7 +90,7 @@ jobs:
       # Common Go security mistakes. G104 (unchecked errors) is left to review: the code marks the deliberate ones.
       # G304 (a file read from a variable path) is left out: every such path is the config folder or one this process
       # made. Deliberate exceptions carry a #nosec with their reason. Test fixtures, examples and dev tools aren't shipped.
-      - uses: securego/gosec@v2.30.0
+      - uses: securego/gosec@v2.31.0
         with:
           args: -exclude=G104,G304 -exclude-dir=examples -exclude-dir=tools -exclude-dir=fixtures ./...
       - uses: pnpm/action-setup@v6
